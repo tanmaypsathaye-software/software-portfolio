@@ -9,4 +9,4 @@
 | [Project Two](project-two/) | [One sentence] | [Tools] |
 
 ## Contact
-[LinkedIn] https://www.linkedin.com/in/tanmay-sathaye-684367233/
+[LinkedIn] (https://www.linkedin.com/in/tanmay-sathaye-684367233/)
