@@ -1,5 +1,5 @@
 # software-portfolio
-# [Your Name]: Projects
+# Tanmay Sathaye: Projects
 
 [One or two sentences: your focus and the role you're looking for.]
 
