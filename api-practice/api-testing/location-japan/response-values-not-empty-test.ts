@@ -1,0 +1,27 @@
+import {test, expect} from '@playwright/test';
+import dotenv from 'dotenv';
+
+dotenv.config();
+const apiKey = process.env.API_KEY;
+const url = process.env.URL;
+
+test('OSAKA JAPAN: Verify that all values in the response are not empty', async ({request}) => {
+    const response = await request.get(`${url}search.json`, {
+        params: {
+            q: 'sushi',
+            location: "Osaka, Osaka, Japan",
+            api_key: apiKey!,
+            hl: "ja",
+             gl: "jp",
+            google_domain: "google.co.jp",
+        },
+    });
+
+    const data = await response.json();
+
+    JSON.stringify(data, (key, value) => {
+        expect(['null', '""', '[]', '{}'], `"${key}" is empty`).not.toContain(JSON.stringify(value));
+        return value;
+    });
+    console.log(JSON.stringify(data, null, 2))
+});
